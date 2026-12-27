@@ -1,0 +1,22 @@
+{
+  "items": {
+    "example-item-id": {
+      "title": "Example Wool Blazer (Size S)",
+      "url": "https://www.vinted.co.uk/items/0000000000",
+      "price": 50,
+      "offers_sent": [
+        {
+          "buyer": "example_buyer",
+          "amount": 45,
+          "at": "2026-01-01T12:00:00+00:00",
+          "note": "10% off listed price"
+        }
+      ]
+    }
+  },
+  "last_check": {
+    "at": "2026-01-01T12:00:00+00:00",
+    "zone": "Europe/London",
+    "result": "No new likes, offers, or sales."
+  }
+}
